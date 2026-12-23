@@ -1,0 +1,18 @@
+# MoonBit build output and local dependencies
+/_build/
+/.mooncakes/
+/target/
+/.moon/
+
+# Test artifacts
+/coverage/
+/*.profraw
+/*.profdata
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
